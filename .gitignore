@@ -1,0 +1,48 @@
+# -----------------------------
+# General
+# -----------------------------
+.DS_Store
+Thumbs.db
+*.log
+
+# -----------------------------
+# Environment files
+# -----------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+
+node_modules
+android/app/build
+android/app/src/main/assets
+android/app/src/main/res/raw
+android/app/src/main/res/raw-xxhdpi
+android/app/src/main/res/raw-xxxhdpi
+android/app/src/main/res/raw-xxxxhdpi
+android/app/src/main/res/raw-xxxxxxhdpi
+android/app/src/main/res/raw-xxxxxxxhdpi
+android/app/src/main/res/raw-xxxxxxxxhdpi
+android/app/src/main/res/raw-xxxxxxxxxhdpi
+android/app/src/main/res/raw-xxxxxxxxxxhdpi
+
+# -----------------------------
+# IDE / Editor
+# -----------------------------
+.vscode/
+.idea/
+*.iml
+
+# -----------------------------
+# OS / Temporary Files
+# -----------------------------
+*.swp
+*.swo
